@@ -1,0 +1,24 @@
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Large model checkpoints & datasets (download via scripts/instructions)
+checkpoints/*.tar
+checkpoints/*.pth
+checkpoints/*.pt
+UETrack/data/
+UETrack/test/
+UETrack/tensorboard/
+UETrack/lib/test/evaluation/local.py
+UETrack/lib/train/admin/local.py
+outputs/
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
